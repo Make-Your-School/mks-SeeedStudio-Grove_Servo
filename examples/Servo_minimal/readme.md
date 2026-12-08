@@ -1,5 +1,7 @@
 # Servo - minimal
 
+> **Hinweis:** dieses Beispiel wurde noch nicht mit diesem Servo getestet.
+
 Der Servo fährt nacheinander verschiedene Positionen an.
 
 - schließe einen Servo an Pin D5 des Arduino / Grove Shield an
