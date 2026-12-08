@@ -1,7 +1,5 @@
 # Servo - hin und her
 
-> **Hinweis:** dieses Beispiel wurde noch nicht mit diesem Servo getestet.
-
 Der Servo bewegt sich langsam von einer Seite zur anderen und wieder zurück.
 
 - schließe einen Servo an Pin D5 des Arduino / Grove Shield an
@@ -13,3 +11,6 @@ Der Servo bewegt sich langsam von einer Seite zur anderen und wieder zurück.
     - und beginnt von vorne
 
 Ändere `schrittDauer` im Sketch, um den Servo schneller oder langsamer zu bewegen.
+
+Brummt der Servo an einem Ende, dann drückt er gegen den Anschlag. Ermittle mit dem Beispiel
+`Servo_Kalibrieren` die passenden Werte für `pulsMin` und `pulsMax`.

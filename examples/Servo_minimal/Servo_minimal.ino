@@ -5,6 +5,10 @@
 
 // Pin, an dem der Servo angeschlossen ist
 const int servoPin = 5;
+// kürzester und längster Puls für diesen Servo (in Mikrosekunden).
+// ermittelt mit dem Beispiel Servo_Kalibrieren
+const int pulsMin = 600;
+const int pulsMax = 2500;
 // so lange hat der Servo Zeit, eine Position zu erreichen (in Millisekunden)
 const int wartezeit = 1000;
 
@@ -24,13 +28,14 @@ void setup() {
     Serial.println("Servo_minimal.ino");
 
     // verknüpfe meinServo mit dem Pin des Servos
-    meinServo.attach(servoPin);
+    meinServo.attach(servoPin, pulsMin, pulsMax);
 
-    // fahre zur Position 0 (linker Anschlag)
+    // fahre zur Position 0 (rechter Anschlag)
+    // von oben gesehen: im Uhrzeigersinn
     meinServo.write(0);
     delay(wartezeit);
 
-    // fahre zur Position 180 (rechter Anschlag)
+    // fahre zur Position 180 (linker Anschlag)
     meinServo.write(180);
     delay(wartezeit);
 
