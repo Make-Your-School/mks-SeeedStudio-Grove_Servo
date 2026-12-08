@@ -12,3 +12,8 @@ Wenn du wissen willst, welchen Wert der Servo gerade hat:
 - öffne den Seriellen Monitor
 - stelle die Geschwindigkeit auf 115200 ein
 - dort wird der gelesene Wert des Dreh-Reglers und die daraus berechnete Position des Servos angezeigt
+
+## Serieller Plotter
+
+Du kannst die Werte auch als Kurve ansehen: schließe den Seriellen Monitor und öffne in der
+Arduino IDE unter _Werkzeuge_ den _Seriellen Plotter_ (Geschwindigkeit 115200).
