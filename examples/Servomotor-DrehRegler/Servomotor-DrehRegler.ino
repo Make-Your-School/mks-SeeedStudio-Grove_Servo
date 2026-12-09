@@ -10,7 +10,7 @@ Servo meinServo;
 const int drehreglerPin = A0;
 const int servoPin = 5;
 // kürzester und längster Puls für diesen Servo (in Mikrosekunden).
-// ermittelt mit dem Beispiel Servo_Kalibrieren
+// ermittelt mit dem Beispiel Servomotor-Kalibrieren
 const int pulsMin = 600;
 const int pulsMax = 2500;
 
@@ -24,7 +24,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Servo_DrehRegler.ino");
+    Serial.println("Servomotor-DrehRegler.ino");
 
     // definiere den Pin des Dreh-Reglers als Eingang.
     pinMode(drehreglerPin, INPUT);

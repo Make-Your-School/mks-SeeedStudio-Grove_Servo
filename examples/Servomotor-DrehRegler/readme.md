@@ -14,7 +14,7 @@ Wenn du wissen willst, welchen Wert der Servo gerade hat:
 - dort wird der gelesene Wert des Dreh-Reglers und die daraus berechnete Position des Servos angezeigt
 
 Brummt der Servo an einem Ende, dann drückt er gegen den Anschlag. Ermittle mit dem Beispiel
-`Servo_Kalibrieren` die passenden Werte für `pulsMin` und `pulsMax`.
+`Servomotor-Kalibrieren` die passenden Werte für `pulsMin` und `pulsMax`.
 
 ## Serieller Plotter
 
