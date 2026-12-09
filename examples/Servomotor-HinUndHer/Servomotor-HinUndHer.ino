@@ -1,5 +1,6 @@
 // Beispiel um einen Servo langsam hin und her zu bewegen.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-SeeedStudio-Grove_Servo
 
 #include <Servo.h>
 

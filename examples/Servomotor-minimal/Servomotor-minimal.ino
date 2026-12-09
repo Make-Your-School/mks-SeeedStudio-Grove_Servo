@@ -1,5 +1,6 @@
 // minimal Beispiel um einen Servo an verschiedene Positionen zu fahren.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-SeeedStudio-Grove_Servo
 
 #include <Servo.h>
 

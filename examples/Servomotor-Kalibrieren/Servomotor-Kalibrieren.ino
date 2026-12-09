@@ -1,5 +1,6 @@
 // Beispiel um herauszufinden, wie weit sich ein Servo drehen kann.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-SeeedStudio-Grove_Servo
 
 #include <Servo.h>
 
